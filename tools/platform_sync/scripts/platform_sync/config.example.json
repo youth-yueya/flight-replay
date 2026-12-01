@@ -1,0 +1,12 @@
+{
+  "base_url": "https://race.we-taos.com",
+  "proxy": "",
+  "download_root": "../../platform_replays",
+  "team_name": "第二组",
+  "player_name_prefixes": ["CR7"],
+  "request_interval_s": 1.0,
+  "max_retries": 3,
+  "page_size": 30,
+  "timeout_ms": 60000,
+  "user_data_dir": "browser_profile"
+}

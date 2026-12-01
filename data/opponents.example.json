@@ -1,0 +1,5 @@
+[
+  { "name": "Grind", "path": "D:/path/to/opponents-repo/grind/grind/player.py" },
+  { "name": "Entry54", "path": "D:/path/to/opponents-repo/benchmarks/cr77_entry54/player.py" },
+  { "name": "random_local", "path": "D:/path/to/opponents-repo/opponents/random_local/player.py" }
+]

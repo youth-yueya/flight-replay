@@ -1,0 +1,26 @@
+# 虚拟环境与依赖
+.venv/
+__pycache__/
+*.pyc
+.idea/
+frontend/node_modules/
+frontend/dist/
+
+# 本地数据与密钥（勿提交）
+data/*
+!data/opponents.example.json
+!data/bvr_checker_config.example.json
+
+# 平台同步的本地配置与登录态（勿提交）
+tools/platform_sync/**/config.json
+tools/platform_sync/**/browser_profile/
+tools/platform_sync/**/state/
+
+# 成果汇报 PPT（与代码无关，不放仓库）
+*.pptx
+
+# 其他
+.DS_Store
+*.log
+*.bak
+.env

@@ -1,0 +1,5 @@
+{
+  "python": "D:/path/to/bvr-mission/.venv/Scripts/python.exe",
+  "host": "127.0.0.1",
+  "port": 19920
+}
